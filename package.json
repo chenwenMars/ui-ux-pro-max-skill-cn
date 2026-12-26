@@ -11,7 +11,12 @@
     "astro": "astro"
   },
   "dependencies": {
-    "astro": "^7.4.5"
+    "@fontsource-variable/noto-sans-sc": "^6.0.0",
+    "@fontsource-variable/noto-serif-sc": "^6.0.0",
+    "@fontsource/instrument-serif": "^6.0.0",
+    "@fontsource/jetbrains-mono": "^6.0.0",
+    "@fontsource/space-grotesk": "^6.0.0",
+    "astro": "^7.5.3"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",

@@ -1,675 +1,844 @@
 ---
+import '@fontsource/instrument-serif/400.css';
+import '@fontsource/instrument-serif/400-italic.css';
+import '@fontsource/space-grotesk/latin-400.css';
+import '@fontsource/space-grotesk/latin-500.css';
+import '@fontsource/space-grotesk/latin-600.css';
+import '@fontsource/space-grotesk/latin-700.css';
+import '@fontsource/jetbrains-mono/latin-400.css';
+import '@fontsource/jetbrains-mono/latin-500.css';
+import '@fontsource/jetbrains-mono/latin-600.css';
+import '@fontsource-variable/noto-sans-sc';
+import '@fontsource-variable/noto-serif-sc';
 import '../styles/global.css';
 ---
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-theme="dark">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>UI/UX Pro Max | AI 全能设计技能教程</title>
+    <title>UI/UX Pro Max · 设计棱镜｜把混沌需求，折射成设计光谱</title>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-    <meta name="theme-color" content="#020617">
+    <meta name="theme-color" content="#0A0A0E">
     <link rel="canonical" href="https://ui.cod.ndjp.net/">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://ui.cod.ndjp.net/">
-    <meta property="og:site_name" content="UI/UX Pro Max 中文教程">
+    <meta property="og:site_name" content="UI/UX Pro Max">
     <meta property="og:locale" content="zh_CN">
-    <meta property="og:title" content="UI/UX Pro Max | AI 全能设计技能教程">
+    <meta property="og:title" content="UI/UX Pro Max · 设计棱镜｜给 AI 注入审美直觉">
     <meta property="og:description"
-        content="UI/UX Pro Max 官方中文教程（已同步上游 v2.15.0）：79 种可检索 UI 风格、192 套行业配色、74 种字体配对、22 个技术栈、119 条 UX 准则与 192 条行业推理规则，支持 20+ AI 编码助手。">
+        content="一句像白光般模糊的需求，穿过 194 条行业推理规则与 BM25 检索构成的棱镜，折射出风格、配色、字体、动效与边界。80 种 UI 风格 · 194 套配色 · 22 个技术栈。">
     <meta property="og:image"
         content="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/raw/main/screenshots/website.png">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="UI/UX Pro Max | AI 全能设计技能教程">
-    <meta name="twitter:description"
-        content="79 种可检索 UI 风格、192 套行业配色、22 个技术栈与 192 条行业推理规则，为 20+ AI 编码助手提供专业级设计智能。">
-    <meta name="twitter:image"
-        content="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/raw/main/screenshots/website.png">
-    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet"
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
+    <meta name="twitter:title" content="UI/UX Pro Max · 设计棱镜">
+    <meta name="twitter:description" content="80 种可检索 UI 风格、194 套行业配色、194 条推理规则，为 20+ AI 编码助手提供设计智能。">
     <meta name="description"
-        content="UI/UX Pro Max 官方中文教程（已同步上游 v2.15.0）：为 Claude Code, Cursor, Windsurf, Antigravity, Kiro, Codex CLI 等 20+ AI 编码助手提供专业级设计智能。包含 79 种可检索 UI 风格、192 套行业配色方案、74 种字体配对、25 种图表类型、22 个技术栈、119 条 UX 准则和 192 条行业推理规则。">
-    <meta name="keywords" content="UI UX, AI Design, Claude Code, Cursor, Windsurf, Antigravity, 设计系统, 配色方案">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+        content="UI/UX Pro Max：通过设计棱镜般的推理引擎，把一句自然语言需求折射为完整的 UI/UX 设计系统。包含 80 种可检索 UI 风格、194 套配色、74 组字体、141 条 UX 准则、22 个技术栈，支持 Claude Code、Cursor、Codex、Copilot 等 20+ AI 助手。">
+    <meta name="keywords" content="UI UX Pro Max, 设计智能, AI 审美, Claude Code, Cursor, 设计系统, 配色, 字体配对, Prism">
 </head>
 
 <body>
+    <svg class="svg-sprite" aria-hidden="true" focusable="false">
+        <defs>
+            <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></symbol>
+            <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+            <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></symbol>
+            <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+            <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4.5 4.5L19 7"/></symbol>
+            <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m20 20-4.5-4.5"/></symbol>
+            <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+            <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+            <symbol id="i-terminal" viewBox="0 0 24 24"><path d="m5 7 5 5-5 5M12 17h7"/></symbol>
+            <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4"/></symbol>
+            <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 6-5 6 5 6M16 6l5 6-5 6"/></symbol>
+            <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02A9.58 9.58 0 0 1 12 6.8a9.5 9.5 0 0 1 2.5.34c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></symbol>
+        </defs>
+    </svg>
+
     <a class="skip-link" href="#main">跳到主要内容</a>
-    <!-- Background Effects -->
-    <div class="bg-effects">
-        <div class="blob blob-1"></div>
-        <div class="blob blob-2"></div>
-        <div class="blob blob-3"></div>
-    </div>
-    <div class="grid-pattern"></div>
 
     <!-- Navigation -->
-    <nav id="navbar">
-        <div class="nav-container">
-            <a href="#top" class="logo">
-                <div class="logo-icon">🎨</div>
-                <span class="logo-text">UI/UX Pro Max</span>
+    <header class="top-nav" id="navbar">
+        <div class="nav-inner">
+            <a href="#top" class="brand" aria-label="UI/UX Pro Max 设计棱镜首页">
+                <svg class="prism-logo" viewBox="0 0 40 40" aria-hidden="true">
+                    <defs>
+                        <linearGradient id="logoSpec" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0" stop-color="#FF4D24"/><stop offset=".5" stop-color="#FFB627"/><stop offset="1" stop-color="#3BE8D8"/>
+                        </linearGradient>
+                    </defs>
+                    <path d="M2 21h12" stroke="#F4F0E8" stroke-width="2" stroke-linecap="round"/>
+                    <path d="M25 19 38 12M26 21h12M25 23l13 7" stroke="url(#logoSpec)" stroke-width="2.4" stroke-linecap="round"/>
+                    <polygon points="20,6 30,31 10,31" fill="rgba(255,255,255,0.06)" stroke="#F4F0E8" stroke-width="1.6" stroke-linejoin="round"/>
+                </svg>
+                <span class="brand-word">UI/UX <span>Pro Max</span></span>
             </a>
-            <ul class="nav-links" id="nav-menu">
-                <li><a href="#whats-new">v2.15</a></li>
-                <li><a href="#features">特性</a></li>
-                <li><a href="#install">安装</a></li>
-                <li><a href="#usage">使用</a></li>
-                <li><a href="#workflow">原理</a></li>
-                <li><a href="#stacks">技术栈</a></li>
-            </ul>
-            <button class="nav-toggle" aria-label="打开导航菜单" aria-expanded="false" aria-controls="nav-menu">
-                <i class="fas fa-bars" aria-hidden="true"></i>
-            </button>
-            <div class="nav-cta">
-                <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill" target="_blank" rel="noopener noreferrer" class="github-btn">
-                    <i class="fab fa-github" aria-hidden="true"></i>
+
+            <nav class="nav-links" id="nav-menu" aria-label="主导航">
+                <a href="#engine">原理</a>
+                <a href="#styles">风格切片</a>
+                <a href="#stacks">技术栈星图</a>
+                <a href="#install">安装</a>
+                <a href="#playground">提示词</a>
+            </nav>
+
+            <div class="nav-right">
+                <button type="button" class="kbd-trigger" id="open-palette-btn" aria-label="打开命令速查面板（快捷键 Ctrl+K 或 Command+K）">
+                    <svg class="icon"><use href="#i-search"/></svg>
+                    <span>速查</span><kbd>⌘K</kbd>
+                </button>
+                <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill" target="_blank" rel="noopener noreferrer" class="gh-link" aria-label="GitHub">
+                    <svg class="icon"><use href="#i-github"/></svg>
                     <span>GitHub</span>
                 </a>
+                <button type="button" class="nav-toggle" aria-label="打开导航菜单" aria-expanded="false" aria-controls="nav-menu">
+                    <span></span><span></span>
+                </button>
             </div>
         </div>
-    </nav>
+    </header>
 
     <main id="main" tabindex="-1">
-    <!-- Hero Section -->
-    <section class="hero" id="top">
-        <div class="hero-badge">
-            <i class="fas fa-wand-magic-sparkles" aria-hidden="true"></i>
-            <span>已同步上游 v2.15.0：79 种可检索 UI 风格 + 192 套行业配色</span>
-        </div>
-        <h1 class="hero-title">
-            <span class="gradient-text">UI/UX Pro Max</span><br>
-            <span class="highlight">全能设计 AI 技能</span>
-        </h1>
-        <p class="hero-subtitle">
-            通过 AI 推理引擎，为产品类型自动生成完整设计系统。<br>
-            覆盖 192 个行业规则、22 个技术栈与 20+ AI 编码平台，让你的 AI 像顶级产品设计团队一样思考和交付。
-        </p>
-        <div class="hero-cta">
-            <a href="#install" class="btn btn-primary">
-                <i class="fas fa-rocket" aria-hidden="true"></i>
-                <span>立即开始</span>
-            </a>
-            <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-                <i class="fab fa-github" aria-hidden="true"></i>
-                <span>查看 GitHub</span>
-            </a>
-        </div>
+        <!-- ================= HERO: THE PRISM ================= -->
+        <section class="prism-hero" id="top">
+            <canvas id="aurora-canvas" class="aurora-canvas" aria-hidden="true"></canvas>
+            <div class="hero-grain" aria-hidden="true"></div>
 
-    </section>
-
-    <!-- Stats Bar -->
-    <div class="stats-bar">
-        <div class="stat-item">
-            <div class="stat-number">79</div>
-            <div class="stat-label">UI 风格</div>
-        </div>
-        <div class="stat-item">
-            <div class="stat-number">192</div>
-            <div class="stat-label">配色方案</div>
-        </div>
-        <div class="stat-item">
-            <div class="stat-number">74</div>
-            <div class="stat-label">字体配对</div>
-        </div>
-        <div class="stat-item">
-            <div class="stat-number">25</div>
-            <div class="stat-label">图表类型</div>
-        </div>
-        <div class="stat-item">
-            <div class="stat-number">119</div>
-            <div class="stat-label">UX 准则</div>
-        </div>
-        <div class="stat-item">
-            <div class="stat-number">192</div>
-            <div class="stat-label">推理规则</div>
-        </div>
-    </div>
-
-
-
-    <!-- What's New Section -->
-    <section id="whats-new" class="section">
-        <div class="section-header">
-            <span class="section-badge">旗舰功能</span>
-            <h2 class="section-title">智能设计系统生成器</h2>
-            <p class="section-subtitle">AI 会分析你的项目需求，自动生成包含模式、风格、颜色、字体、动效、反模式和交付检查清单的完整设计系统。</p>
-        </div>
-        <div class="design-system-card">
-            <div class="design-system-content">
-                <h3>从一句需求到完整设计决策</h3>
-                <p>例如“为美容水疗中心做着陆页”，系统会匹配服务行业规则，推荐 Hero-Centric + Social Proof 页面结构、Soft UI Evolution 风格、柔和粉/鼠尾草绿/金色调色板，以及优雅的 Cormorant Garamond / Montserrat 字体组合。</p>
-                <ul class="check-list">
-                    <li>5 路并行检索：192 种产品类型、79 种 UI 风格、192 套配色、34 种页面模式、74 组字体</li>
-                    <li>BM25 排名与 192 条条件推理规则结合，过滤行业反模式</li>
-                    <li>输出预交付检查清单：对比度、焦点态、动效降级、响应式尺寸</li>
-                </ul>
-            </div>
-            <div class="terminal-card">
-                <pre>python3 .claude/skills/ui-ux-pro-max/scripts/search.py \
-  "beauty spa wellness" --design-system -p "Serenity Spa"</pre>
-            </div>
-        </div>
-
-        <div class="content-block">
-            <h3 class="subsection-title">🆕 v2.0 → v2.15 其他亮点</h3>
-            <div class="features-grid">
-                <div class="feature-card">
-                    <div class="feature-icon"><i class="fas fa-font" aria-hidden="true"></i></div>
-                    <h3>1900+ 可检索字体库</h3>
-                    <p>新增 Google Fonts 全量数据库（1934 款字体），支持按名称与授权方式检索，与 74 组精选配对互补。</p>
+            <div class="wrap hero-inner">
+                <div class="hero-topline">
+                    <span class="eyebrow-mono"><i class="spec-dot"></i>UI/UX PRO MAX · DESIGN INTELLIGENCE ENGINE</span>
+                    <span class="eyebrow-right">PRISM NO. 001 — 白光与秩序</span>
                 </div>
-                <div class="feature-card">
-                    <div class="feature-icon"><i class="fas fa-icons" aria-hidden="true"></i></div>
-                    <h3>105 个图标 + 17 组动效预设</h3>
-                    <p>精选 Phosphor 图标检索域与 17 个 GSAP 动效预设，可通过 <code>--domain icons</code> / <code>--domain motion</code> 查询。</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon"><i class="fas fa-cubes" aria-hidden="true"></i></div>
-                    <h3>6 个附加设计技能</h3>
-                    <p>brand、design、design-system、ui-styling、banner-design、slides，覆盖品牌、横幅与幻灯片设计。</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon"><i class="fas fa-text-height" aria-hidden="true"></i></div>
-                    <h3>韧性文本与紧凑 UI 准则</h3>
-                    <p>标题换行、长词折行、Chip/徽章溢出、被中断的微交互等生产环境常见问题的处理指南。</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon"><i class="fas fa-paint-roller" aria-hidden="true"></i></div>
-                    <h3>为现有应用换肤</h3>
-                    <p>新增 Retheme 工作流与迁移检查清单：复用现有语义 Token，逐组件替换硬编码样式，不重建主题体系。</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon"><i class="fas fa-code-branch" aria-hidden="true"></i></div>
-                    <h3>版本感知框架搜索</h3>
-                    <p>React 19、Nuxt UI v4.12 等最新栈指南；显式查询旧版本（如 Svelte 4、Next.js 15）只返回策展的遗留指南。</p>
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- Features Section -->
-    <section id="features" class="section">
-        <div class="section-header">
-            <span class="section-badge">核心特性</span>
-            <h2 class="section-title">什么是 UI/UX Pro Max?</h2>
-            <p class="section-subtitle">
-                一个专为 AI 编码助手打造的设计智能系统。核心是设计系统生成器：根据产品类型并行检索风格、配色、排版、落地页模式和反模式。
-            </p>
-        </div>
-        <div class="features-grid">
-            <div class="feature-card">
-                <div class="feature-icon"><i class="fas fa-palette" aria-hidden="true"></i></div>
-                <h3>79 种可检索 UI 风格</h3>
-                <p>50 个常用风格持续推荐，涵盖玻璃拟态、粘土拟态、极简主义、野兽派、Bento Grid、AI-Native UI，以及 Fluent 2、Shopify Polaris、Adobe Spectrum 等官方设计系统。</p>
-            </div>
-            <div class="feature-card">
-                <div class="feature-icon"><i class="fas fa-swatchbook" aria-hidden="true"></i></div>
-                <h3>192 套配色方案</h3>
-                <p>与 192 种产品类型一一对齐的行业专属配色：SaaS、金融科技、医疗健康、电商、服务业、创意和新兴科技。</p>
-            </div>
-            <div class="feature-card">
-                <div class="feature-icon"><i class="fas fa-font" aria-hidden="true"></i></div>
-                <h3>74 种字体配对</h3>
-                <p>精心策划的 Google Fonts 排版组合，自动处理字体导入和排版层次结构，并可检索 1900+ 款字体全量库。</p>
-            </div>
-            <div class="feature-card">
-                <div class="feature-icon"><i class="fas fa-chart-pie" aria-hidden="true"></i></div>
-                <h3>25 种图表类型</h3>
-                <p>为仪表盘和数据分析场景提供最科学的可视化建议，让数据呈现更专业。</p>
-            </div>
-            <div class="feature-card">
-                <div class="feature-icon"><i class="fas fa-layer-group" aria-hidden="true"></i></div>
-                <h3>22 个技术栈</h3>
-                <p>React、Next.js、Nuxt UI、Svelte、shadcn/ui、Angular、Laravel、Three.js、SwiftUI、Jetpack Compose、Flutter，以及 WPF、WinUI 3、Avalonia 等桌面框架专属指南。</p>
-            </div>
-            <div class="feature-card">
-                <div class="feature-icon"><i class="fas fa-list-check" aria-hidden="true"></i></div>
-                <h3>119 条 UX 准则</h3>
-                <p>最佳实践、反模式与无障碍规则，新增韧性文本布局、紧凑标签溢出和可取消交互等生产级准则。</p>
-            </div>
-            <div class="feature-card">
-                <div class="feature-icon"><i class="fas fa-brain" aria-hidden="true"></i></div>
-                <h3>192 条行业推理规则</h3>
-                <p>为科技、金融、医疗、电商、服务、创意、生活方式和新兴科技提供产品类型专属设计决策。</p>
-            </div>
-            <div class="feature-card">
-                <div class="feature-icon"><i class="fas fa-shapes" aria-hidden="true"></i></div>
-                <h3>105 个图标 + 17 组动效</h3>
-                <p>精选 Phosphor 图标库与 GSAP 动效预设独立成域，让图标语义和动效节奏都有据可依。</p>
-            </div>
-        </div>
-    </section>
+                <div class="hero-title-grid">
+                    <h1 class="hero-title">
+                        <span class="h-line">给 AI 一束<span class="white-word">白光</span>，</span>
+                        <span class="h-line">还你一片<span class="spectrum-word">设计光谱</span><span class="spectrum-dot">。</span></span>
+                    </h1>
+                    <div class="hero-side-note">
+                        <em class="serif-italic">Refract<br>the chaos.</em>
+                        <p>把模糊的一句想法，折射为风格、色彩、字体、动效与不可逾越的边界。</p>
+                    </div>
+                </div>
 
-    <!-- Installation Section -->
-    <section id="install" class="section">
-        <div class="section-header">
-            <span class="section-badge">快速开始</span>
-            <h2 class="section-title">安装指南</h2>
-            <p class="section-subtitle">选择最适合你的安装方式，为你的 AI 助手注入设计灵魂</p>
-        </div>
-        <div class="install-container">
-            <!-- Tabs -->
-            <div class="install-tabs" role="tablist" aria-label="安装方式">
-                <button class="install-tab active" id="tab-cli" type="button" role="tab" aria-selected="true" aria-controls="cli" tabindex="0" data-tab="cli">CLI 安装 (推荐)</button>
-                <button class="install-tab" id="tab-marketplace" type="button" role="tab" aria-selected="false" aria-controls="marketplace" tabindex="-1" data-tab="marketplace">Claude Marketplace</button>
-                <button class="install-tab" id="tab-manual" type="button" role="tab" aria-selected="false" aria-controls="manual" tabindex="-1" data-tab="manual">手动安装</button>
-                <button class="install-tab" id="tab-prereq" type="button" role="tab" aria-selected="false" aria-controls="prereq" tabindex="-1" data-tab="prereq">前置条件</button>
-            </div>
+                <!-- Interactive Prism Stage -->
+                <div class="prism-stage" id="prism-stage">
+                    <svg class="beam-svg" id="beam-svg" aria-hidden="true">
+                        <defs>
+                            <linearGradient id="whiteBeamGrad" x1="0" y1="0" x2="1" y2="0">
+                                <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.15"/>
+                                <stop offset="0.7" stop-color="#FFFFFF" stop-opacity="0.85"/>
+                                <stop offset="1" stop-color="#FFFFFF"/>
+                            </linearGradient>
+                            <linearGradient id="innerBeamGrad" x1="0" y1="0" x2="1" y2="0">
+                                <stop offset="0" stop-color="#FFFFFF"/>
+                                <stop offset="0.35" stop-color="#FF4D24"/>
+                                <stop offset="0.7" stop-color="#FFB627"/>
+                                <stop offset="1" stop-color="#3BE8D8"/>
+                            </linearGradient>
+                            <linearGradient id="rayGrad0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FF5C38"/><stop offset="1" stop-color="#E8B4B8"/></linearGradient>
+                            <linearGradient id="rayGrad1" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FF8A3D"/><stop offset="1" stop-color="#A8D5BA"/></linearGradient>
+                            <linearGradient id="rayGrad2" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FFD43B"/><stop offset="1" stop-color="#D4AF37"/></linearGradient>
+                            <linearGradient id="rayGrad3" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#3BE8D8"/><stop offset="1" stop-color="#FF7A5C"/></linearGradient>
+                            <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+                                <feGaussianBlur stdDeviation="4" result="b"/>
+                                <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+                            </filter>
+                        </defs>
+                        <path id="in-beam-glow" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="10" stroke-linecap="round"/>
+                        <path id="in-beam" fill="none" stroke="url(#whiteBeamGrad)" stroke-width="2.4" stroke-linecap="round"/>
+                        <path id="prism-inner-beam" fill="none" stroke="url(#innerBeamGrad)" stroke-width="3" stroke-linecap="round"/>
+                        <g id="out-beams">
+                            <path class="ray-halo" data-ray="0" fill="none" stroke="#E8B4B8" stroke-opacity="0.14" stroke-width="16" stroke-linecap="round"/>
+                            <path class="ray-line" data-ray="0" fill="none" stroke="url(#rayGrad0)" stroke-width="2.4" stroke-linecap="round"/>
+                            <path class="ray-halo" data-ray="1" fill="none" stroke="#A8D5BA" stroke-opacity="0.14" stroke-width="16" stroke-linecap="round"/>
+                            <path class="ray-line" data-ray="1" fill="none" stroke="url(#rayGrad1)" stroke-width="2.4" stroke-linecap="round"/>
+                            <path class="ray-halo" data-ray="2" fill="none" stroke="#D4AF37" stroke-opacity="0.14" stroke-width="16" stroke-linecap="round"/>
+                            <path class="ray-line" data-ray="2" fill="none" stroke="url(#rayGrad2)" stroke-width="2.4" stroke-linecap="round"/>
+                            <path class="ray-halo" data-ray="3" fill="none" stroke="#FF7A5C" stroke-opacity="0.12" stroke-width="16" stroke-linecap="round"/>
+                            <path class="ray-line" data-ray="3" fill="none" stroke="url(#rayGrad3)" stroke-width="2.4" stroke-linecap="round"/>
+                        </g>
+                        <g id="beam-particles" filter="url(#softGlow)"></g>
+                    </svg>
 
-            <!-- CLI Installation -->
-            <div class="install-content active" id="cli" role="tabpanel" aria-labelledby="tab-cli">
-                <div class="code-block">
-                    <div class="code-header">
-                        <div class="code-dots">
-                            <span class="code-dot red"></span>
-                            <span class="code-dot yellow"></span>
-                            <span class="code-dot green"></span>
+                    <!-- Input White Light -->
+                    <div class="prism-input-node" id="prism-input-node">
+                        <div class="input-head"><span class="input-dot"></span><span>原始灵感 · INPUT</span></div>
+                        <label for="idea-input" class="sr-only">输入你的设计需求</label>
+                        <textarea id="idea-input" rows="3" maxlength="60" aria-label="输入你的设计需求，实时生成检索命令">为我的水疗中心设计落地页</textarea>
+                        <div class="preset-pills" role="group" aria-label="切换灵感光谱预设">
+                            <button type="button" class="preset-pill active" data-preset="spa" aria-pressed="true"><i style="background:#E8B4B8"></i>疗愈水疗</button>
+                            <button type="button" class="preset-pill" data-preset="finance" aria-pressed="false"><i style="background:#3D6BFF"></i>极客金融</button>
+                            <button type="button" class="preset-pill" data-preset="street" aria-pressed="false"><i style="background:#D4FF3F"></i>街头涂鸦</button>
+                            <button type="button" class="preset-pill" data-preset="bauhaus" aria-pressed="false"><i style="background:#FF4D24"></i>包豪斯秩序</button>
                         </div>
-                        <button class="copy-btn" data-code="cli-main" aria-label="复制完整安装命令">
-                            <i class="fas fa-copy" aria-hidden="true"></i>
-                            <span>复制</span>
+                    </div>
+
+                    <!-- Prism Object -->
+                    <div class="prism-core" id="prism-core">
+                        <svg class="prism-svg" viewBox="0 0 220 200" aria-hidden="true">
+                            <defs>
+                                <linearGradient id="prismEdge" x1="0" y1="0" x2="1" y2="1">
+                                    <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.95"/>
+                                    <stop offset="0.5" stop-color="#9CA3AF" stop-opacity="0.4"/>
+                                    <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.85"/>
+                                </linearGradient>
+                                <linearGradient id="prismGlass" x1="0" y1="0" x2="1" y2="1">
+                                    <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.16"/>
+                                    <stop offset="0.45" stop-color="#FFFFFF" stop-opacity="0.02"/>
+                                    <stop offset="1" stop-color="#FFB627" stop-opacity="0.12"/>
+                                </linearGradient>
+                            </defs>
+                            <polygon points="110,14 204,182 16,182" fill="url(#prismGlass)" stroke="url(#prismEdge)" stroke-width="2.2" stroke-linejoin="round"/>
+                            <polygon points="110,14 150,182 16,182" fill="#FFFFFF" opacity="0.045"/>
+                            <line x1="110" y1="14" x2="126" y2="182" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="1"/>
+                            <circle class="prism-flare" cx="180" cy="138" r="5.5" fill="#FFF7E0" opacity="0.9"/>
+                        </svg>
+                        <span class="prism-engine-tag">BM25 × 194 规则</span>
+                    </div>
+
+                    <!-- 4 Dispersed Slats -->
+                    <div class="prism-outputs" id="prism-outputs">
+                        <article class="ray-slat slat-style" data-ray="0" style="--ray-color:#E8B4B8">
+                            <div class="slat-label"><span>01</span>风格 · STYLE</div>
+                            <h3 id="out-style">Soft UI Evolution</h3>
+                            <p id="out-style-tags">柔和阴影 · 细腻层次 · 有机曲线</p>
+                            <div class="slat-foot-mono" id="out-pattern-mini">Hero-Centric</div>
+                        </article>
+                        <article class="ray-slat slat-palette" data-ray="1" style="--ray-color:#A8D5BA">
+                            <div class="slat-label"><span>02</span>配色 · PALETTE</div>
+                            <div class="slat-swatches" id="out-swatches">
+                                <button type="button" data-hex="#E8B4B8" style="background:#E8B4B8" title="复制 #E8B4B8" aria-label="复制色值 #E8B4B8"></button>
+                                <button type="button" data-hex="#A8D5BA" style="background:#A8D5BA" title="复制 #A8D5BA" aria-label="复制色值 #A8D5BA"></button>
+                                <button type="button" data-hex="#D4AF37" style="background:#D4AF37" title="复制 #D4AF37" aria-label="复制色值 #D4AF37"></button>
+                                <button type="button" data-hex="#FFF5F5" style="background:#FFF5F5" title="复制 #FFF5F5" aria-label="复制色值 #FFF5F5"></button>
+                            </div>
+                            <div class="slat-hex-row" id="out-hexes"><span>#E8B4B8</span><span>#A8D5BA</span><span>#D4AF37</span><span>#FFF5F5</span></div>
+                        </article>
+                        <article class="ray-slat slat-type" data-ray="2" style="--ray-color:#D4AF37">
+                            <div class="slat-label"><span>03</span>字体 · TYPE</div>
+                            <div class="type-aa" id="out-aa">Aa</div>
+                            <p class="type-pair" id="out-font">Cormorant Garamond / Montserrat</p>
+                        </article>
+                        <article class="ray-slat slat-boundary" data-ray="3" style="--ray-color:#FF7A5C">
+                            <div class="slat-label"><span>04</span>边界 · BOUNDARY</div>
+                            <h3 id="out-pattern">Hero-Centric</h3>
+                            <div class="avoid-box"><span>反模式</span><p id="out-avoid">霓虹高饱和 · 生硬动画</p></div>
+                        </article>
+                    </div>
+                </div>
+
+                <div class="hero-command-row">
+                    <div class="live-query">
+                        <span class="lq-tag">LIVE</span>
+                        <code id="hero-query">python3 search.py "beauty spa wellness" --design-system -p "Serenity Spa"</code>
+                        <button type="button" class="lq-copy" data-copy-target="hero-query" aria-label="复制生成命令">
+                            <svg class="icon"><use href="#i-copy"/></svg><span>复制命令</span>
                         </button>
                     </div>
-                    <div class="code-body" tabindex="0" role="region" aria-label="CLI 安装命令">
-                        <pre
-                            id="cli-main"><span class="comment"># 全局安装 CLI 工具</span>
-<span class="command">npm install</span> <span class="flag">-g</span> <span class="value">ui-ux-pro-max-cli</span>
-
-<span class="comment"># 进入你的项目目录</span>
-<span class="command">cd</span> <span class="value">/path/to/your/project</span>
-
-<span class="comment"># 为指定 AI 助手安装技能</span>
-<span class="command">uipro init</span> <span class="flag">--ai</span> <span class="value">claude</span>      <span class="comment"># Claude Code</span>
-<span class="command">uipro init</span> <span class="flag">--ai</span> <span class="value">cursor</span>      <span class="comment"># Cursor</span>
-<span class="command">uipro init</span> <span class="flag">--ai</span> <span class="value">windsurf</span>    <span class="comment"># Windsurf</span>
-<span class="command">uipro init</span> <span class="flag">--ai</span> <span class="value">antigravity</span> <span class="comment"># Antigravity</span>
-<span class="command">uipro init</span> <span class="flag">--ai</span> <span class="value">copilot</span>     <span class="comment"># GitHub Copilot</span>
-<span class="command">uipro init</span> <span class="flag">--ai</span> <span class="value">kiro</span>        <span class="comment"># Kiro</span>
-<span class="command">uipro init</span> <span class="flag">--ai</span> <span class="value">codex</span>       <span class="comment"># Codex CLI</span>
-<span class="command">uipro init</span> <span class="flag">--ai</span> <span class="value">qoder</span>       <span class="comment"># Qoder</span>
-<span class="command">uipro init</span> <span class="flag">--ai</span> <span class="value">roocode</span>     <span class="comment"># Roo Code</span>
-<span class="command">uipro init</span> <span class="flag">--ai</span> <span class="value">gemini</span>      <span class="comment"># Gemini CLI</span>
-<span class="command">uipro init</span> <span class="flag">--ai</span> <span class="value">trae</span>        <span class="comment"># Trae</span>
-<span class="command">uipro init</span> <span class="flag">--ai</span> <span class="value">opencode</span>    <span class="comment"># OpenCode</span>
-<span class="command">uipro init</span> <span class="flag">--ai</span> <span class="value">continue</span>    <span class="comment"># Continue</span>
-<span class="command">uipro init</span> <span class="flag">--ai</span> <span class="value">codebuddy</span>   <span class="comment"># CodeBuddy</span>
-<span class="command">uipro init</span> <span class="flag">--ai</span> <span class="value">droid</span>       <span class="comment"># Droid (Factory)</span>
-<span class="command">uipro init</span> <span class="flag">--ai</span> <span class="value">kilocode</span>    <span class="comment"># KiloCode</span>
-<span class="command">uipro init</span> <span class="flag">--ai</span> <span class="value">warp</span>        <span class="comment"># Warp</span>
-<span class="command">uipro init</span> <span class="flag">--ai</span> <span class="value">augment</span>     <span class="comment"># Augment</span>
-<span class="command">uipro init</span> <span class="flag">--ai</span> <span class="value">codewhale</span>   <span class="comment"># CodeWhale</span>
-<span class="command">uipro init</span> <span class="flag">--ai</span> <span class="value">zcode</span>       <span class="comment"># ZCode</span>
-<span class="command">uipro init</span> <span class="flag">--ai</span> <span class="value">kimi</span>        <span class="comment"># Kimi Code</span>
-<span class="command">uipro init</span> <span class="flag">--ai</span> <span class="value">amazonq</span>     <span class="comment"># Amazon Q Developer</span>
-<span class="command">uipro init</span> <span class="flag">--ai</span> <span class="value">openclaw</span>    <span class="comment"># OpenClaw</span>
-<span class="command">uipro init</span> <span class="flag">--ai</span> <span class="value">autoclaw</span>    <span class="comment"># AutoClaw</span>
-<span class="command">uipro init</span> <span class="flag">--ai</span> <span class="value">universal</span>   <span class="comment"># 通用 Agent 标准 (.agents/skills/)</span>
-<span class="command">uipro init</span> <span class="flag">--ai</span> <span class="value">all</span>         <span class="comment"># 所有 AI 助手</span></pre>
+                    <div class="hero-actions">
+                        <a href="#install" class="cta-solid">立即安装</a>
+                        <a href="#styles" class="cta-ghost">逛风格切片</a>
                     </div>
                 </div>
 
-                <h3 class="install-subheading">全局安装（所有项目可用）</h3>
-                <div class="code-block">
-                    <div class="code-header">
-                        <div class="code-dots">
-                            <span class="code-dot red"></span>
-                            <span class="code-dot yellow"></span>
-                            <span class="code-dot green"></span>
+                <!-- Metrics Ribbon -->
+                <div class="metrics-ribbon" aria-label="核心数据指标">
+                    <div class="metric"><strong>80</strong><span>可检索风格<em>51 活跃</em></span></div>
+                    <div class="metric"><strong>194</strong><span>行业配色<em>1:1 产品对齐</em></span></div>
+                    <div class="metric"><strong>74</strong><span>字体配对<em>+1,934 字体库</em></span></div>
+                    <div class="metric"><strong>141</strong><span>UX 准则<em>含无障碍规范</em></span></div>
+                    <div class="metric"><strong>194</strong><span>推理规则<em>JSON 条件决策</em></span></div>
+                    <div class="metric"><strong>20<span class="plus">+</span></strong><span>AI 平台<em>即插即用</em></span></div>
+                </div>
+            </div>
+        </section>
+
+        <span id="whats-new" class="anchor-alias" aria-hidden="true"></span>
+
+        <!-- ================= 01 THE ENGINE ================= -->
+        <section id="engine" class="chapter engine-chapter">
+            <div class="wrap engine-layout">
+                <div class="engine-intro">
+                    <div class="chapter-kicker"><span>01</span>THE REASONING ENGINE</div>
+                    <h2 class="chapter-title">混乱之外，<br>皆有<em>秩序</em>。</h2>
+                    <p class="chapter-lead">设计系统生成器不是随机拼贴色卡。它先以 BM25 算法在五大知识域中并行打捞候选，再用 194 条行业条件规则裁决优先级、过滤反模式。</p>
+                    <div class="taxonomy-mini" aria-label="风格状态分布：51 活跃，29 补充，9 弃用">
+                        <div class="tax-mini-bar"><span style="flex:51" class="tm-a"></span><span style="flex:29" class="tm-b"></span><span style="flex:9" class="tm-c"></span></div>
+                        <div class="tax-mini-legend"><span><i class="tm-a"></i>51 活跃推荐</span><span><i class="tm-b"></i>29 补充检索</span><span><i class="tm-c"></i>9 弃用重定向</span></div>
+                    </div>
+                    <div class="five-streams" aria-label="五路并行检索的数据域">
+                        <div><b>194</b><span>产品分类</span></div>
+                        <div><b>80</b><span>UI 风格</span></div>
+                        <div><b>194</b><span>配色方案</span></div>
+                        <div><b>34</b><span>页面模式</span></div>
+                        <div><b>74</b><span>字体配对</span></div>
+                    </div>
+                </div>
+
+                <div class="index-accordion" id="index-accordion">
+                    <div class="acc-item open">
+                        <button type="button" class="acc-trigger" aria-expanded="true" aria-controls="acc-p-1" id="acc-b-1">
+                            <span class="acc-no">01</span>
+                            <span class="acc-title">风格分类与推理</span>
+                            <span class="acc-meta">80 种风格 · 51 活跃</span>
+                            <span class="acc-icon"><svg class="icon"><use href="#i-chevron-down"/></svg></span>
+                        </button>
+                        <div class="acc-panel" id="acc-p-1" role="region" aria-labelledby="acc-b-1">
+                            <div class="acc-body">
+                                <p>每个风格都有稳定 ID 与别名。常规推荐只参与 51 个活跃风格；补充集仅在精确名称或明确的官方设计系统意图下召回，避免误伤。官方设计系统包含 Fluent 2、Shopify Polaris、Adobe Spectrum、Apple Native Experience；Liquid Glass 限定为 Apple 平台材质。</p>
+                                <div class="pill-line"><span>Fluent 2</span><span>Shopify Polaris</span><span>Adobe Spectrum</span><span>Apple Native</span><span class="dim-pill">Material 3 Expressive</span></div>
+                                <div class="acc-code">
+                                    <code>search.py "glassmorphism" --domain style</code>
+                                    <button type="button" data-copy-text='python3 .claude/skills/ui-ux-pro-max/scripts/search.py "glassmorphism" --domain style' aria-label="复制风格检索命令"><svg class="icon"><use href="#i-copy"/></svg></button>
+                                </div>
+                            </div>
                         </div>
-                        <button class="copy-btn" data-code="cli-global" aria-label="复制全局安装命令">
-                            <i class="fas fa-copy" aria-hidden="true"></i>
-                            <span>复制</span>
+                    </div>
+
+                    <div class="acc-item">
+                        <button type="button" class="acc-trigger" aria-expanded="false" aria-controls="acc-p-2" id="acc-b-2">
+                            <span class="acc-no">02</span>
+                            <span class="acc-title">配色、Token 与持久化</span>
+                            <span class="acc-meta">194 套配色</span>
+                            <span class="acc-icon"><svg class="icon"><use href="#i-chevron-down"/></svg></span>
+                        </button>
+                        <div class="acc-panel" id="acc-p-2" role="region" aria-labelledby="acc-b-2" hidden>
+                            <div class="acc-body">
+                                <p>194 套调色板与 194 种产品类型一一对齐。通过 <code>--tokens dtcg</code> 导出 W3C Design Tokens JSON，或 <code>--tokens css</code> 导出 <code>:root</code> CSS 变量；<code>--persist</code> 写入 <code>MASTER.md</code>（全局事实源）与 <code>pages/*.md</code>（页面覆盖），还可附带自包含 <code>preview.html</code>。</p>
+                                <div class="token-inline">
+                                    <div class="seg-pills" role="group" aria-label="Token 预览格式">
+                                        <button type="button" class="tok-btn active" data-tok="dtcg" aria-pressed="true">dtcg JSON</button>
+                                        <button type="button" class="tok-btn" data-tok="css" aria-pressed="false">CSS 变量</button>
+                                    </div>
+                                    <pre id="inline-token-pre">&#123;
+  "color": &#123;
+    "primary": &#123;
+      "$value": "#E8B4B8",
+      "$type": "color"
+    &#125;
+  &#125;
+&#125;</pre>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="acc-item">
+                        <button type="button" class="acc-trigger" aria-expanded="false" aria-controls="acc-p-3" id="acc-b-3">
+                            <span class="acc-no">03</span>
+                            <span class="acc-title">字体、图标与动效</span>
+                            <span class="acc-meta">74 组配对</span>
+                            <span class="acc-icon"><svg class="icon"><use href="#i-chevron-down"/></svg></span>
+                        </button>
+                        <div class="acc-panel" id="acc-p-3" role="region" aria-labelledby="acc-b-3" hidden>
+                            <div class="acc-body">
+                                <p>74 组精选 Google Fonts 配对，背靠 <strong>1,934 款已批准字体</strong>全量库（另有 8 项待审排除），自动处理字体导入与层级。图标域提供 105 条精选指导，由 1,512 个 Phosphor 图标清单离线校验；动效域提供 17 组 GSAP 预设。</p>
+                                <div class="pill-line"><span>brand</span><span>design</span><span>design-system</span><span>ui-styling</span><span>banner-design</span><span>slides</span></div>
+                                <p class="pill-caption">除主技能外，另附 6 个品牌、识别与版式设计技能。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="acc-item">
+                        <button type="button" class="acc-trigger" aria-expanded="false" aria-controls="acc-p-4" id="acc-b-4">
+                            <span class="acc-no">04</span>
+                            <span class="acc-title">UX 准则与弹性界面</span>
+                            <span class="acc-meta">141 条准则</span>
+                            <span class="acc-icon"><svg class="icon"><use href="#i-chevron-down"/></svg></span>
+                        </button>
+                        <div class="acc-panel" id="acc-p-4" role="region" aria-labelledby="acc-b-4" hidden>
+                            <div class="acc-body">
+                                <p>覆盖无障碍、反模式与真实生产环境细节：标题平衡换行属于渐进增强；长 URL 安全折行；Chip 与 Badge 可换行或提供 <code>+n</code> 入口且不只靠颜色传达含义；动画中断后焦点与语义状态必须正确；另含 Web 地图（署名/分级统计图/弹窗/聚合）、表单错误恢复与 IME 安全的 Enter 快捷键。</p>
+                                <div class="pill-line"><span>25 种图表类型</span><span>对比度 ≥ 4.5:1</span><span>375 / 768 / 1024 / 1440</span><span>prefers-reduced-motion</span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="acc-item">
+                        <button type="button" class="acc-trigger" aria-expanded="false" aria-controls="acc-p-5" id="acc-b-5">
+                            <span class="acc-no">05</span>
+                            <span class="acc-title">RTL 兼容与版本感知</span>
+                            <span class="acc-meta">22 技术栈 · --rtl</span>
+                            <span class="acc-icon"><svg class="icon"><use href="#i-chevron-down"/></svg></span>
+                        </button>
+                        <div class="acc-panel" id="acc-p-5" role="region" aria-labelledby="acc-b-5" hidden>
+                            <div class="acc-body">
+                                <p>风格与产品条目带有 <code>rtl_level</code>（full 可直接镜像 / partial 局部调整 / caveats 方向敏感），支持阿拉伯语、希伯来语、波斯语界面筛选；显式指定旧版本（如 <code>Next.js 15</code>、<code>Svelte 4</code>）只返回策展的遗留指南，不与现代框架混排。</p>
+                                <div class="acc-code">
+                                    <code>search.py "dashboard" --domain style --rtl=full</code>
+                                    <button type="button" data-copy-text='python3 .claude/skills/ui-ux-pro-max/scripts/search.py "dashboard" --domain style --rtl=full' aria-label="复制 RTL 检索命令"><svg class="icon"><use href="#i-copy"/></svg></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= 02 STYLE GALLERY ================= -->
+        <section id="styles" class="chapter gallery-chapter">
+            <span id="features" class="anchor-alias" aria-hidden="true"></span>
+            <div class="wrap">
+                <div class="gallery-head">
+                    <div>
+                        <div class="chapter-kicker"><span>02</span>THE STYLE GALLERY</div>
+                        <h2 class="chapter-title">六种美学的<em>切片</em></h2>
+                    </div>
+                    <div class="gallery-head-right">
+                        <p>风格不是标签，而是光影、材质与比例的性格。<br>点击任意标本，打开放大的风格档案。</p>
+                        <span class="serif-italic gallery-en">Form, light &amp; proportion.</span>
+                    </div>
+                </div>
+
+                <div class="gallery-mosaic">
+                    <article class="style-piece">
+                        <button type="button" class="style-open" data-style="glass" aria-haspopup="dialog" aria-label="打开玻璃拟态风格档案">
+                            <div class="style-art art-glass">
+                                <span class="art-index">FIG. 01 — REFRACTION</span>
+                                <div class="glass-blob gb-1"></div>
+                                <div class="glass-blob gb-2"></div>
+                                <div class="glass-sheet">
+                                    <span class="gs-chip">FROSTED · 24PX</span>
+                                    <strong>光穿过表面，<br>留下柔和的边界。</strong>
+                                    <div class="gs-bar"><i></i><i></i><i></i></div>
+                                </div>
+                                <div class="glass-orb"></div>
+                            </div>
+                            <div class="piece-caption">
+                                <div><h3>玻璃拟态</h3><span>Glassmorphism</span></div>
+                                <div class="cap-end"><span class="cap-dots"><i style="background:#FF4D24"></i><i style="background:#FFB627"></i><i style="background:#3BE8D8"></i></span></div>
+                            </div>
+                        </button>
+                    </article>
+
+                    <article class="style-piece">
+                        <button type="button" class="style-open" data-style="brutal" aria-haspopup="dialog" aria-label="打开粗野主义风格档案">
+                            <div class="style-art art-brutal">
+                                <span class="art-index">FIG. 02 — RAW FORM</span>
+                                <div class="brut-word">RAW</div>
+                                <div class="brut-block">NO<br>RULES</div>
+                                <div class="brut-stamp">≠</div>
+                                <div class="brut-barcode" aria-hidden="true"></div>
+                            </div>
+                            <div class="piece-caption">
+                                <div><h3>粗野主义</h3><span>Brutalism</span></div>
+                                <div class="cap-end"><span class="cap-dots"><i style="background:#D4FF3F"></i><i style="background:#111111"></i><i style="background:#FF4D24"></i></span></div>
+                            </div>
+                        </button>
+                    </article>
+
+                    <article class="style-piece">
+                        <button type="button" class="style-open" data-style="soft" aria-haspopup="dialog" aria-label="打开柔和 UI 进化版风格档案">
+                            <div class="style-art art-soft">
+                                <span class="art-index">FIG. 03 — TACTILE</span>
+                                <div class="soft-squircle"><span class="soft-heart">✦</span></div>
+                                <div class="soft-dial"><span class="soft-knob"></span></div>
+                                <div class="soft-pill-btn">Soft touch</div>
+                            </div>
+                            <div class="piece-caption">
+                                <div><h3>柔和 UI 进化版</h3><span>Soft UI Evolution</span></div>
+                                <div class="cap-end"><span class="cap-dots"><i style="background:#E8B4B8"></i><i style="background:#A8D5BA"></i><i style="background:#D4AF37"></i></span></div>
+                            </div>
+                        </button>
+                    </article>
+
+                    <article class="style-piece">
+                        <button type="button" class="style-open" data-style="bento" aria-haspopup="dialog" aria-label="打开 Bento 网格风格档案">
+                            <div class="style-art art-bento">
+                                <span class="art-index">FIG. 04 — MODULAR</span>
+                                <div class="bento-mosaic">
+                                    <div class="bt-hero"><small>ACTIVE USERS</small><b>98.4<span>%</span></b><svg viewBox="0 0 200 44" preserveAspectRatio="none" aria-hidden="true"><path d="M0 38 C30 34 42 20 65 24 S105 4 130 12 S170 2 200 4" fill="none" stroke="#6EA8FF" stroke-width="3"/></svg></div>
+                                    <div class="bt-ring"><svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="30" fill="none" stroke="#262B3B" stroke-width="8"/><circle cx="40" cy="40" r="30" fill="none" stroke="#3D6BFF" stroke-width="8" stroke-dasharray="142 188" stroke-linecap="round"/></svg><b>76</b></div>
+                                    <div class="bt-note"><span class="bt-dot"></span>Modular</div>
+                                    <div class="bt-grad"></div>
+                                </div>
+                            </div>
+                            <div class="piece-caption">
+                                <div><h3>Bento 网格</h3><span>Bento Grid</span></div>
+                                <div class="cap-end"><span class="cap-dots"><i style="background:#3D6BFF"></i><i style="background:#1E2332"></i><i style="background:#6EA8FF"></i></span></div>
+                            </div>
+                        </button>
+                    </article>
+
+                    <article class="style-piece">
+                        <button type="button" class="style-open" data-style="swiss" aria-haspopup="dialog" aria-label="打开极简主义与瑞士风格档案">
+                            <div class="style-art art-swiss">
+                                <span class="art-index">FIG. 05 — RASTER</span>
+                                <div class="swiss-circle"></div>
+                                <div class="swiss-bar"></div>
+                                <div class="swiss-type">Ordnung<br><span>网格即自由</span></div>
+                                <div class="swiss-meta">ZÜRICH · 1957 · GRID SYSTEM</div>
+                            </div>
+                            <div class="piece-caption">
+                                <div><h3>极简主义与瑞士风格</h3><span>Minimalism &amp; Swiss Style</span></div>
+                                <div class="cap-end"><span class="cap-dots"><i style="background:#E63312"></i><i style="background:#111111"></i><i style="background:#F6F3EC"></i></span></div>
+                            </div>
+                        </button>
+                    </article>
+
+                    <article class="style-piece">
+                        <button type="button" class="style-open" data-style="ainative" aria-haspopup="dialog" aria-label="打开 AI 原生 UI 风格档案">
+                            <div class="style-art art-ai">
+                                <span class="art-index">FIG. 06 — SYNTHESIS</span>
+                                <div class="ai-orbits"><i class="ai-o1"></i><i class="ai-o2"></i><i class="ai-o3"></i><span class="ai-core"></span></div>
+                                <div class="ai-prompt-pill"><span class="ai-spark">✦</span>Generate with intent…<span class="ai-cursor"></span></div>
+                            </div>
+                            <div class="piece-caption">
+                                <div><h3>AI 原生 UI</h3><span>AI-Native UI</span></div>
+                                <div class="cap-end"><span class="cap-dots"><i style="background:#3BE8D8"></i><i style="background:#FF4D24"></i><i style="background:#0D1017"></i></span></div>
+                            </div>
+                        </button>
+                    </article>
+                </div>
+
+                <p class="gallery-foot-note">目录另有粘土拟态、新拟态、深色模式等 80 种可检索风格 —— 在 <a href="#install">终端</a> 中输入风格关键词即可检索完整指导。</p>
+            </div>
+        </section>
+
+        <!-- ================= 03 STACK CONSTELLATION ================= -->
+        <section id="stacks" class="chapter constellation-chapter">
+            <div class="wrap">
+                <div class="chapter-head-split">
+                    <div>
+                        <div class="chapter-kicker"><span>03</span>THE STACK CONSTELLATION</div>
+                        <h2 class="chapter-title">22 个技术栈，<br>环绕同一个<em>核心</em></h2>
+                    </div>
+                    <p class="chapter-lead">外层是 12 个 Web 与后端框架，中环是 6 个桌面框架，内环是 4 个移动与跨平台栈。点击任意星体，查看它的专属指南焦点。</p>
+                </div>
+
+                <div class="constellation-layout">
+                    <div class="constellation-stage">
+                        <span class="stage-hint" aria-hidden="true">CLICK NODE TO INSPECT</span>
+                        <svg id="constellation-svg" viewBox="0 0 720 720" role="group" aria-label="技术栈轨道星图，点击星体查看详情"></svg>
+                        <div class="constellation-legend" aria-hidden="true">
+                            <span><i class="lg-web"></i>Web 与后端 · 12</span>
+                            <span><i class="lg-mob"></i>移动与跨平台 · 4</span>
+                            <span><i class="lg-desk"></i>桌面端 · 6</span>
+                        </div>
+                    </div>
+
+                    <div class="constellation-panel">
+                        <div class="stack-filter-bar" role="group" aria-label="按生态筛选技术栈">
+                            <button type="button" class="sg-btn active" data-sg="all" aria-pressed="true">全部</button>
+                            <button type="button" class="sg-btn" data-sg="web" aria-pressed="false">Web</button>
+                            <button type="button" class="sg-btn" data-sg="mobile" aria-pressed="false">移动</button>
+                            <button type="button" class="sg-btn" data-sg="desktop" aria-pressed="false">桌面</button>
+                        </div>
+
+                        <div class="stack-detail" id="stack-detail" aria-live="polite">
+                            <div class="sd-top">
+                                <span class="sd-mono" id="sd-mono">Re</span>
+                                <div>
+                                    <span class="sd-cat" id="sd-cat">WEB · 生态核心</span>
+                                    <h3 id="sd-name">React</h3>
+                                </div>
+                            </div>
+                            <p class="sd-desc" id="sd-desc">组件化思维与语义 Token 的结合，关注状态层级、可访问性与现代 React 最佳实践。</p>
+                            <div class="sd-tags" id="sd-tags"><span>组件层级</span><span>设计 Token</span><span>无障碍</span></div>
+                            <div class="sd-query">
+                                <span class="mini-cap">推荐检索命令</span>
+                                <code id="sd-cmd">search.py "component design" --stack react</code>
+                                <button type="button" class="sd-copy" id="sd-copy-btn" data-copy-target="sd-cmd">
+                                    <svg class="icon"><use href="#i-copy"/></svg><span>复制命令</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <p class="stack-default-note">提示：未指定技术栈时默认使用 HTML + Tailwind；显式提及 <code>Svelte 4</code> 等旧版本号会触发遗留指南检索。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= 04 INSTALL ================= -->
+        <section id="install" class="chapter install-chapter">
+            <div class="wrap">
+                <div class="chapter-head-split">
+                    <div>
+                        <div class="chapter-kicker"><span>04</span>INSTALLATION</div>
+                        <h2 class="chapter-title">把棱镜放进<br>你的<em>编辑器</em></h2>
+                    </div>
+                    <p class="chapter-lead">只需 Python 3.x 标准库即可运行搜索脚本。选择你的安装方式与 AI 助手，右侧终端会实时拼出干净的命令。</p>
+                </div>
+
+                <div class="install-composer">
+                    <div class="ic-left">
+                        <div class="ic-methods" role="tablist" aria-label="安装方式">
+                            <button type="button" class="ic-method active" id="m-tab-cli" role="tab" aria-selected="true" aria-controls="mp-cli" tabindex="0" data-method="mp-cli">
+                                <span class="icm-no">01</span>
+                                <span class="icm-text"><strong>官方 CLI 安装</strong><small>动态生成各平台最新模板 · 推荐</small></span>
+                                <svg class="icon"><use href="#i-arrow-right"/></svg>
+                            </button>
+                            <button type="button" class="ic-method" id="m-tab-mp" role="tab" aria-selected="false" aria-controls="mp-mp" tabindex="-1" data-method="mp-mp">
+                                <span class="icm-no">02</span>
+                                <span class="icm-text"><strong>Claude 插件市场</strong><small>Marketplace 两条命令直达</small></span>
+                                <svg class="icon"><use href="#i-arrow-right"/></svg>
+                            </button>
+                            <button type="button" class="ic-method" id="m-tab-gh" role="tab" aria-selected="false" aria-controls="mp-gh" tabindex="-1" data-method="mp-gh">
+                                <span class="icm-no">03</span>
+                                <span class="icm-text"><strong>GitHub CLI</strong><small>gh skill install 拉取技能目录</small></span>
+                                <svg class="icon"><use href="#i-arrow-right"/></svg>
+                            </button>
+                            <button type="button" class="ic-method" id="m-tab-manual" role="tab" aria-selected="false" aria-controls="mp-manual" tabindex="-1" data-method="mp-manual">
+                                <span class="icm-no">04</span>
+                                <span class="icm-text"><strong>手动目录对照</strong><small>各平台技能文件位置</small></span>
+                                <svg class="icon"><use href="#i-arrow-right"/></svg>
+                            </button>
+                        </div>
+
+                        <div class="prereq-strip">
+                            <svg class="icon"><use href="#i-terminal"/></svg>
+                            <div><strong>前置条件：Python 3.x</strong><p>仅标准库，不装依赖、不发网络请求。Windows 可用 <code>winget install Python.Python.3.12</code>。</p></div>
+                        </div>
+                        <p class="pkg-note">npm 包名 <code>ui-ux-pro-max-cli</code>，命令名 <code>uipro</code>（旧包 <code>uipro-cli</code> 已废弃）。</p>
+                    </div>
+
+                    <div class="ic-right">
+                        <div class="ic-panel active" id="mp-cli" role="tabpanel" aria-labelledby="m-tab-cli">
+                            <div class="cli-controls">
+                                <div class="cli-scope-row">
+                                    <span class="ctrl-label">安装范围</span>
+                                    <div class="scope-switch" role="group" aria-label="安装范围">
+                                        <button type="button" class="scope-btn active" data-scope="local" aria-pressed="true">当前项目</button>
+                                        <button type="button" class="scope-btn" data-scope="global" aria-pressed="false">全局 --global</button>
+                                    </div>
+                                </div>
+                                <div class="chip-picker-head">
+                                    <span class="ctrl-label">选择 AI 助手（可多选）</span>
+                                    <button type="button" class="link-mini-btn" id="reset-platforms">恢复默认</button>
+                                </div>
+                                <div class="platform-chips" id="platform-chips" role="group" aria-label="选择目标 AI 助手"></div>
+                            </div>
+                            <div class="term-window">
+                                <div class="term-top">
+                                    <span class="term-dots"><i></i><i></i><i></i></span>
+                                    <span class="term-file">terminal — uipro</span>
+                                    <button type="button" class="term-copy-btn" data-copy-target="composer-pre">
+                                        <svg class="icon"><use href="#i-copy"/></svg><span>复制命令</span>
+                                    </button>
+                                </div>
+                                <pre class="term-pre" id="composer-pre"></pre>
+                            </div>
+                        </div>
+
+                        <div class="ic-panel" id="mp-mp" role="tabpanel" aria-labelledby="m-tab-mp" hidden>
+                            <div class="term-window tall-term">
+                                <div class="term-top">
+                                    <span class="term-dots"><i></i><i></i><i></i></span>
+                                    <span class="term-file">Claude Code</span>
+                                    <button type="button" class="term-copy-btn" data-copy-target="mp-pre"><svg class="icon"><use href="#i-copy"/></svg><span>复制命令</span></button>
+                                </div>
+                                <pre class="term-pre" id="mp-pre"><span class="c-dim"># 添加插件市场</span>
+<span class="c-cmd">/plugin marketplace add</span> <span class="c-val">nextlevelbuilder/ui-ux-pro-max-skill</span>
+
+<span class="c-dim"># 安装插件</span>
+<span class="c-cmd">/plugin install</span> <span class="c-val">ui-ux-pro-max@ui-ux-pro-max-skill</span></pre>
+                            </div>
+                            <p class="panel-footnote">不依赖特定 Agent 的客户端也可通过 <code>.agents/plugins/marketplace.json</code> 使用同一仓库与插件来源。</p>
+                        </div>
+
+                        <div class="ic-panel" id="mp-gh" role="tabpanel" aria-labelledby="m-tab-gh" hidden>
+                            <div class="term-window tall-term">
+                                <div class="term-top">
+                                    <span class="term-dots"><i></i><i></i><i></i></span>
+                                    <span class="term-file">GitHub CLI</span>
+                                    <button type="button" class="term-copy-btn" data-copy-target="gh-pre"><svg class="icon"><use href="#i-copy"/></svg><span>复制命令</span></button>
+                                </div>
+                                <pre class="term-pre" id="gh-pre"><span class="c-cmd">gh skill install</span> <span class="c-val">nextlevelbuilder/ui-ux-pro-max-skill</span> <span class="c-flag">.claude/skills/ui-ux-pro-max</span></pre>
+                            </div>
+                            <p class="panel-footnote">默认拉取至 Claude Code 目录；安装其他平台时可替换目标目录，或直接用官方 CLI 自动处理结构。</p>
+                        </div>
+
+                        <div class="ic-panel" id="mp-manual" role="tabpanel" aria-labelledby="m-tab-manual" hidden>
+                            <div class="manual-table-wrap">
+                                <table class="manual-table">
+                                    <thead><tr><th>平台</th><th>技能路径</th></tr></thead>
+                                    <tbody>
+                                        <tr><td>Claude Code</td><td><code>.claude/skills/ui-ux-pro-max/</code></td></tr>
+                                        <tr><td>Cursor</td><td><code>.cursor/skills/ui-ux-pro-max/</code></td></tr>
+                                        <tr><td>Windsurf</td><td><code>.windsurf/skills/ui-ux-pro-max/</code></td></tr>
+                                        <tr><td>GitHub Copilot</td><td><code>.github/skills/ui-ux-pro-max/</code></td></tr>
+                                        <tr><td>Antigravity / 通用</td><td><code>.agents/skills/ui-ux-pro-max/</code></td></tr>
+                                        <tr><td>MiniMax Code</td><td><code>.minimax/skills/ui-ux-pro-max/</code></td></tr>
+                                        <tr><td>Kiro</td><td><code>.kiro/steering/ui-ux-pro-max/SKILL.md</code></td></tr>
+                                        <tr><td>Amazon Q</td><td><code>.amazonq/skills/</code>（规则置于 <code>.amazonq/rules/</code>）</td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                            <p class="panel-footnote">手动安装请保持文件夹完整（含 SKILL.md、data 与 scripts）。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= 05 PROMPT PLAYGROUND ================= -->
+        <section id="playground" class="chapter playground-chapter">
+            <span id="usage" class="anchor-alias" aria-hidden="true"></span>
+            <span id="workflow" class="anchor-alias" aria-hidden="true"></span>
+            <span id="commands" class="anchor-alias" aria-hidden="true"></span>
+            <div class="wrap">
+                <div class="pg-header">
+                    <div class="chapter-kicker centered-kicker"><span>05</span>PROMPT COMPOSER</div>
+                    <h2 class="chapter-title">给灵感一个<em>准确的咒语</em></h2>
+                    <p class="pg-lead">直接修改句子里的高亮词槽，下方的完整提示词会随之生长。</p>
+                </div>
+
+                <div class="madlibs-board">
+                    <p class="madlibs-sentence" aria-label="提示词组装句子">
+                        <span>请用 </span><span class="inline-brand">ui-ux-pro-max</span><span>帮我</span>
+                        <select id="ml-action" class="word-slot" aria-label="选择任务动作">
+                            <option value="设计并构建" selected>设计并构建</option>
+                            <option value="重新设计">重新设计</option>
+                            <option value="审查并优化">审查并优化</option>
+                            <option value="构思">构思</option>
+                        </select>
+                        <span>一个</span><span class="slot-group"><select id="ml-product" class="word-slot" aria-label="选择产品类型">
+                            <option value="SaaS 产品着陆页" data-focus="清晰的价值主张 Hero、社交证明与明确的转化 CTA" selected>SaaS 着陆页</option>
+                            <option value="医疗健康分析仪表盘" data-focus="高可读性的图表类型、关键指标层级与异常状态">医疗仪表盘</option>
+                            <option value="金融科技银行 App" data-focus="可信赖的安全感、克制的色彩与稳健的信息层级">金融银行 App</option>
+                            <option value="个人作品集网站" data-focus="编辑感的字体层级、克制的留白与作品主角地位">个人作品集</option>
+                            <option value="电商移动端界面" data-focus="单手操作热区、商品卡片层级与顺畅的加购链路">电商移动端</option>
+                        </select><span>，</span></span><span>整体气质偏向</span><span class="slot-group"><select id="ml-style" class="word-slot" aria-label="选择视觉风格">
+                            <option value="极简主义与瑞士风格 (Minimalism &amp; Swiss Style)" selected>极简瑞士</option>
+                            <option value="柔和 UI 进化版 (Soft UI Evolution)">柔和进化 Soft UI</option>
+                            <option value="玻璃拟态 (Glassmorphism)">玻璃拟态</option>
+                            <option value="Bento 网格 (Bento Grid)">Bento 网格</option>
+                            <option value="粗野主义 (Brutalism)">粗野主义</option>
+                            <option value="AI 原生 UI (AI-Native UI)">AI 原生</option>
+                        </select><span>，</span></span><span>使用</span><span class="slot-group"><select id="ml-stack" class="word-slot" aria-label="选择技术栈">
+                            <option value="HTML + Tailwind" selected>HTML + Tailwind</option>
+                            <option value="React + Tailwind">React + Tailwind</option>
+                            <option value="Next.js">Next.js</option>
+                            <option value="Vue / Nuxt UI">Vue / Nuxt UI</option>
+                            <option value="Svelte">Svelte</option>
+                            <option value="Astro">Astro</option>
+                            <option value="SwiftUI">SwiftUI</option>
+                            <option value="Flutter">Flutter</option>
+                        </select><span>。</span></span>
+                    </p>
+
+                    <div class="ml-toggles">
+                        <label class="ml-pill"><input type="checkbox" id="ml-dark"><span>◐ 支持深色模式</span></label>
+                        <label class="ml-pill"><input type="checkbox" id="ml-tokens"><span>◇ 输出 Design Tokens</span></label>
+                        <label class="ml-pill"><input type="checkbox" id="ml-rtl"><span>⇄ 考虑 RTL 镜像</span></label>
+                        <label class="ml-pill"><input type="checkbox" checked id="ml-a11y"><span>✓ 严格无障碍与动效降级</span></label>
+                    </div>
+                </div>
+
+                <div class="prompt-showcase">
+                    <div class="ps-top">
+                        <span class="ps-live"><i></i>LIVE PROMPT · 实时生成</span>
+                        <button type="button" class="ps-copy" data-copy-target="ps-text">
+                            <svg class="icon"><use href="#i-copy"/></svg><span>复制完整提示词</span>
                         </button>
                     </div>
-                    <div class="code-body" tabindex="0" role="region" aria-label="全局安装命令">
-                        <pre
-                            id="cli-global"><span class="command">uipro init</span> <span class="flag">--ai</span> <span class="value">claude</span> <span class="flag">--global</span>      <span class="comment"># 安装到 ~/.claude/skills/</span>
-<span class="command">uipro init</span> <span class="flag">--ai</span> <span class="value">cursor</span> <span class="flag">--global</span>      <span class="comment"># 安装到 ~/.cursor/skills/</span>
-<span class="command">uipro init</span> <span class="flag">--ai</span> <span class="value">zcode</span> <span class="flag">--global</span>       <span class="comment"># 安装到 ~/.zcode/skills/</span>
-<span class="command">uipro init</span> <span class="flag">--ai</span> <span class="value">kimi</span> <span class="flag">--global</span>        <span class="comment"># 安装到 ~/.kimi-code/skills/</span>
-<span class="command">uipro init</span> <span class="flag">--ai</span> <span class="value">universal</span> <span class="flag">--global</span>   <span class="comment"># 安装到 ~/.agents/skills/</span></pre>
+                    <div class="ps-text" id="ps-text"></div>
+                    <div class="ps-presets">
+                        <span>换肤工作流一键填入 →</span>
+                        <button type="button" id="load-retheme-prompt">载入“为现有 React 应用换肤”完整提示词</button>
                     </div>
                 </div>
 
-                <h3 class="install-subheading">其他 CLI 命令</h3>
-                <div class="code-block">
-                    <div class="code-header">
-                        <div class="code-dots">
-                            <span class="code-dot red"></span>
-                            <span class="code-dot yellow"></span>
-                            <span class="code-dot green"></span>
-                        </div>
-                        <button class="copy-btn" data-code="cli-other" aria-label="复制其他 CLI 命令">
-                            <i class="fas fa-copy" aria-hidden="true"></i>
-                            <span>复制</span>
-                        </button>
-                    </div>
-                    <div class="code-body" tabindex="0" role="region" aria-label="其他 CLI 命令">
-                        <pre
-                            id="cli-other"><span class="command">uipro versions</span>              <span class="comment"># 列出可用版本</span>
-<span class="command">uipro update</span>                <span class="comment"># 从已安装 CLI 包刷新技能文件</span>
-<span class="command">uipro update</span> <span class="flag">--global</span>       <span class="comment"># 刷新全局安装的技能文件</span>
-<span class="command">uipro init</span> <span class="flag">--offline</span>        <span class="comment"># 使用随包模板离线安装</span>
-<span class="command">uipro init</span> <span class="flag">--dry-run</span>        <span class="comment"># 预览安装动作，不写入文件</span>
-<span class="command">uipro uninstall</span>             <span class="comment"># 卸载自动检测到的平台</span>
-<span class="command">uipro uninstall</span> <span class="flag">--ai</span> <span class="value">claude</span> <span class="comment"># 卸载指定平台</span>
-<span class="command">uipro uninstall</span> <span class="flag">--global</span>    <span class="comment"># 移除全局安装</span></pre>
-                    </div>
+                <div class="pro-tips-strip">
+                    <div><span class="pt-num">01</span><p><strong>激活方式</strong>：Claude Code、Cursor、Codex、Copilot 等 21 个平台自动激活；Kiro / Roo Code 可用 <code>/ui-ux-pro-max</code>。</p></div>
+                    <div><span class="pt-num">02</span><p><strong>Trae 用户</strong>：请先切换到 <code>SOLO</code> 模式再提出 UI/UX 需求。</p></div>
+                    <div><span class="pt-num">03</span><p><strong>工作流速查</strong>：提问 → 生成系统 → 匹配规则 → 代码落地 → 交付前检查。</p></div>
                 </div>
             </div>
-
-            <div class="install-content" id="marketplace" role="tabpanel" aria-labelledby="tab-marketplace" hidden>
-                <p class="install-note">Claude Code 可直接通过 Marketplace 安装：</p>
-                <div class="code-block">
-                    <div class="code-header"><div class="code-dots"><span class="code-dot red"></span><span class="code-dot yellow"></span><span class="code-dot green"></span></div><button class="copy-btn" data-code="marketplace-code" aria-label="复制 Marketplace 安装命令"><i class="fas fa-copy" aria-hidden="true"></i><span>复制</span></button></div>
-                    <div class="code-body" tabindex="0" role="region" aria-label="Marketplace 安装命令"><pre id="marketplace-code"><span class="command">/plugin marketplace add</span> <span class="value">nextlevelbuilder/ui-ux-pro-max-skill</span>
-<span class="command">/plugin install</span> <span class="value">ui-ux-pro-max@ui-ux-pro-max-skill</span></pre></div>
-                </div>
-            </div>
-
-            <!-- Manual Installation -->
-            <div class="install-content" id="manual" role="tabpanel" aria-labelledby="tab-manual" hidden>
-                <p class="install-note">v2.0 起平台文件由 CLI 模板动态生成；如果你更喜欢手动安装，请优先参考上游仓库对应目录，或使用 CLI 获得最新结构。常见路径如下（均为技能文件夹，内含 SKILL.md、data 与 scripts）：</p>
-                <div class="table-container" tabindex="0" role="region" aria-label="手动安装目录，可横向滚动">
-                    <table class="styled-table">
-                        <thead>
-                            <tr>
-                                <th scope="col">AI 助手</th>
-                                <th scope="col">需要复制的文件夹</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td><strong>Claude Code</strong></td>
-                                <td><code>.claude/skills/ui-ux-pro-max/</code></td>
-                            </tr>
-                            <tr>
-                                <td><strong>Cursor</strong></td>
-                                <td><code>.cursor/skills/ui-ux-pro-max/</code></td>
-                            </tr>
-                            <tr>
-                                <td><strong>Windsurf</strong></td>
-                                <td><code>.windsurf/skills/ui-ux-pro-max/</code></td>
-                            </tr>
-                            <tr>
-                                <td><strong>Antigravity / 通用 Agent</strong></td>
-                                <td><code>.agents/skills/ui-ux-pro-max/</code></td>
-                            </tr>
-                            <tr>
-                                <td><strong>GitHub Copilot</strong></td>
-                                <td><code>.github/skills/ui-ux-pro-max/</code></td>
-                            </tr>
-                            <tr>
-                                <td><strong>Kiro</strong></td>
-                                <td><code>.kiro/steering/ui-ux-pro-max/SKILL.md</code></td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-            </div>
-
-            <!-- Prerequisites -->
-            <div class="install-content" id="prereq" role="tabpanel" aria-labelledby="tab-prereq" hidden>
-                <div class="prereq-box">
-                    <h3><i class="fas fa-exclamation-triangle" aria-hidden="true"></i> 前置条件</h3>
-                    <p class="prereq-note">搜索脚本需要 Python 3.x 环境支持。</p>
-                </div>
-                <div class="code-block code-block-spaced">
-                    <div class="code-header">
-                        <div class="code-dots">
-                            <span class="code-dot red"></span>
-                            <span class="code-dot yellow"></span>
-                            <span class="code-dot green"></span>
-                        </div>
-                        <button class="copy-btn" data-code="prereq-code" aria-label="复制 Python 检查与安装命令">
-                            <i class="fas fa-copy" aria-hidden="true"></i>
-                            <span>复制</span>
-                        </button>
-                    </div>
-                    <div class="code-body" tabindex="0" role="region" aria-label="Python 检查与安装命令">
-                        <pre id="prereq-code"><span class="comment"># 检查 Python 是否已安装</span>
-<span class="command">python3</span> <span class="flag">--version</span>
-
-<span class="comment"># macOS</span>
-<span class="command">brew install</span> <span class="value">python3</span>
-
-<span class="comment"># Ubuntu/Debian</span>
-<span class="command">sudo apt update</span> &amp;&amp; <span class="command">sudo apt install</span> <span class="value">python3</span>
-
-<span class="comment"># Windows</span>
-<span class="command">winget install</span> <span class="value">Python.Python.3.12</span></pre>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Usage Section -->
-    <section id="usage" class="section">
-        <div class="section-header">
-            <span class="section-badge">使用方法</span>
-            <h2 class="section-title">如何使用</h2>
-            <p class="section-subtitle">根据你使用的 AI 助手，选择对应的激活方式</p>
-        </div>
-
-        <div class="ai-grid">
-            <div class="ai-card">
-                <div class="ai-card-header">
-                    <div class="ai-card-icon"><i class="fas fa-robot" aria-hidden="true"></i></div>
-                    <h3>Claude Code</h3>
-                </div>
-                <p>技能会自动激活。像平时一样自然对话即可：</p>
-                <div class="code-snippet">为我的 SaaS 产品构建一个着陆页</div>
-            </div>
-
-            <div class="ai-card">
-                <div class="ai-card-header">
-                    <div class="ai-card-icon"><i class="fas fa-terminal" aria-hidden="true"></i></div>
-                    <h3>自动激活平台</h3>
-                </div>
-                <p>Claude Code、Cursor、Windsurf、Antigravity、Codex CLI、Continue、Gemini CLI、OpenCode、Qoder、CodeBuddy、Droid、KiloCode、Warp、Augment、CodeWhale、ZCode、Kimi Code、Amazon Q、OpenClaw、GitHub Copilot 会在 UI/UX 请求中自动激活：</p>
-                <div class="code-snippet">为金融科技银行 App 设计深色主题界面</div>
-            </div>
-
-            <div class="ai-card">
-                <div class="ai-card-header">
-                    <div class="ai-card-icon"><i class="fas fa-compass" aria-hidden="true"></i></div>
-                    <h3>斜杠命令平台</h3>
-                </div>
-                <p>Kiro、Roo Code、KiloCode 可用斜杠命令显式调用：</p>
-                <div class="code-snippet">/ui-ux-pro-max 为我的电商应用设计移动端 UI</div>
-            </div>
-
-            <div class="ai-card">
-                <div class="ai-card-header">
-                    <div class="ai-card-icon"><i class="fab fa-github" aria-hidden="true"></i></div>
-                    <h3>Trae SOLO 模式</h3>
-                </div>
-                <p>Trae 用户请先切换到 <code>SOLO</code> 模式，再用自然语言提出 UI/UX 需求。</p>
-                <div class="code-snippet">为我的电商应用制作移动端 UI</div>
-            </div>
-        </div>
-
-        <!-- Example Prompts -->
-        <div class="content-block">
-            <h3 class="subsection-title">💡 示例提示词</h3>
-            <div class="prompts-grid">
-                <div class="prompt-item">
-                    <span class="prompt-icon"><i class="fas fa-globe" aria-hidden="true"></i></span>
-                    <p>为我的 SaaS 产品构建一个着陆页</p>
-                </div>
-                <div class="prompt-item">
-                    <span class="prompt-icon"><i class="fas fa-chart-line" aria-hidden="true"></i></span>
-                    <p>创建一个医疗分析仪表盘</p>
-                </div>
-                <div class="prompt-item">
-                    <span class="prompt-icon"><i class="fas fa-moon" aria-hidden="true"></i></span>
-                    <p>设计一个具有深色模式的个人作品集网站</p>
-                </div>
-                <div class="prompt-item">
-                    <span class="prompt-icon"><i class="fas fa-mobile-alt" aria-hidden="true"></i></span>
-                    <p>为电商应用制作一个移动端 UI</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- How It Works Section -->
-    <section id="workflow" class="section">
-        <div class="section-header">
-            <span class="section-badge">工作原理</span>
-            <h2 class="section-title">它是如何运作的?</h2>
-            <p class="section-subtitle">从提问到交付检查，v2.15 的五步流程</p>
-        </div>
-        <div class="workflow-steps">
-            <div class="workflow-step">
-                <div class="step-number">1</div>
-                <h3>你提问</h3>
-                <p>请求任何 UI/UX 任务：构建、设计、创建、实现、审查、修复、改进</p>
-            </div>
-            <div class="workflow-step">
-                <div class="step-number">2</div>
-                <h3>生成设计系统</h3>
-                <p>AI 通过推理引擎生成页面模式、风格、颜色、字体、动效和反模式</p>
-            </div>
-            <div class="workflow-step">
-                <div class="step-number">3</div>
-                <h3>智能推荐</h3>
-                <p>根据你的产品类型和需求，找到最匹配的设计系统</p>
-            </div>
-            <div class="workflow-step">
-                <div class="step-number">4</div>
-                <h3>代码生成</h3>
-                <p>使用正确的颜色、字体、间距和最佳实践实现 UI</p>
-            </div>
-            <div class="workflow-step">
-                <div class="step-number">5</div>
-                <h3>交付检查</h3>
-                <p>检查点击态、键盘焦点、对比度、动效降级和响应式断点</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Supported Stacks Section -->
-    <section id="stacks" class="section">
-        <div class="section-header">
-            <span class="section-badge">技术栈支持</span>
-            <h2 class="section-title">支持的技术栈</h2>
-            <p class="section-subtitle">该技能为以下所有技术栈提供专属的设计指南</p>
-        </div>
-        <div class="stack-grid">
-            <div class="stack-item">
-                <i class="fab fa-html5" aria-hidden="true"></i>
-                <span>HTML + Tailwind</span>
-            </div>
-            <div class="stack-item">
-                <i class="fab fa-react" aria-hidden="true"></i>
-                <span>React</span>
-            </div>
-            <div class="stack-item">
-                <i class="fas fa-n" aria-hidden="true"></i>
-                <span>Next.js</span>
-            </div>
-            <div class="stack-item">
-                <i class="fas fa-shapes" aria-hidden="true"></i>
-                <span>shadcn/ui</span>
-            </div>
-            <div class="stack-item">
-                <i class="fab fa-vuejs" aria-hidden="true"></i>
-                <span>Vue</span>
-            </div>
-            <div class="stack-item">
-                <i class="fas fa-mountain" aria-hidden="true"></i>
-                <span>Nuxt.js / Nuxt UI</span>
-            </div>
-            <div class="stack-item">
-                <i class="fas fa-fire" aria-hidden="true"></i>
-                <span>Svelte</span>
-            </div>
-            <div class="stack-item">
-                <i class="fas fa-rocket" aria-hidden="true"></i>
-                <span>Astro</span>
-            </div>
-            <div class="stack-item">
-                <i class="fas fa-cube" aria-hidden="true"></i>
-                <span>Three.js</span>
-            </div>
-            <div class="stack-item">
-                <i class="fab fa-angular" aria-hidden="true"></i>
-                <span>Angular</span>
-            </div>
-            <div class="stack-item">
-                <i class="fab fa-laravel" aria-hidden="true"></i>
-                <span>Laravel</span>
-            </div>
-            <div class="stack-item">
-                <i class="fab fa-swift" aria-hidden="true"></i>
-                <span>SwiftUI</span>
-            </div>
-            <div class="stack-item">
-                <i class="fab fa-android" aria-hidden="true"></i>
-                <span>Jetpack Compose</span>
-            </div>
-            <div class="stack-item">
-                <i class="fab fa-react" aria-hidden="true"></i>
-                <span>React Native</span>
-            </div>
-            <div class="stack-item">
-                <i class="fas fa-feather" aria-hidden="true"></i>
-                <span>Flutter</span>
-            </div>
-            <div class="stack-item">
-                <i class="fab fa-java" aria-hidden="true"></i>
-                <span>JavaFX</span>
-            </div>
-            <div class="stack-item">
-                <i class="fab fa-windows" aria-hidden="true"></i>
-                <span>WPF / WinUI 3 / UWP</span>
-            </div>
-            <div class="stack-item">
-                <i class="fas fa-desktop" aria-hidden="true"></i>
-                <span>Avalonia</span>
-            </div>
-            <div class="stack-item">
-                <i class="fas fa-clone" aria-hidden="true"></i>
-                <span>Uno Platform</span>
-            </div>
-        </div>
-        <p class="stack-note">
-            只需在提示词中提及你偏好的技术栈，或默认使用 HTML + Tailwind。
-        </p>
-    </section>
-
+        </section>
     </main>
 
     <!-- Footer -->
-    <footer>
-        <div class="footer-content">
-            <div class="footer-logo">UI/UX Pro Max</div>
-            <p class="footer-subtitle">为 AI 时代打造的卓越设计技能库</p>
-            <div class="footer-links">
-                <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill" target="_blank" rel="noopener noreferrer">
-                    <i class="fab fa-github" aria-hidden="true"></i> GitHub
-                </a>
-                <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.zh.md" target="_blank" rel="noopener noreferrer">
-                    上游中文文档
-                </a>
-                <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">
-                    MIT License
-                </a>
+    <footer class="prism-footer">
+        <div class="wrap">
+            <div class="pf-top">
+                <div class="pf-intro">
+                    <span class="eyebrow-mono">PRISM OF DESIGN INTELLIGENCE</span>
+                    <p>让每一行由 AI 生成的界面，<br>都值得被认真对待。</p>
+                    <div class="pf-cta-row">
+                        <button type="button" class="pf-palette-btn" data-open-palette>
+                            <svg class="icon"><use href="#i-terminal"/></svg>打开命令速查面板 <kbd>⌘K</kbd>
+                        </button>
+                    </div>
+                </div>
+                <div class="pf-col">
+                    <h3>导航</h3>
+                    <a href="#top">棱镜首屏</a>
+                    <a href="#engine">推理原理</a>
+                    <a href="#styles">风格画廊</a>
+                    <a href="#stacks">技术栈星图</a>
+                    <a href="#install">安装指南</a>
+                </div>
+                <div class="pf-col">
+                    <h3>资源</h3>
+                    <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.md" target="_blank" rel="noopener noreferrer">README</a>
+                    <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.zh.md" target="_blank" rel="noopener noreferrer">中文文档</a>
+                    <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/releases" target="_blank" rel="noopener noreferrer">Releases</a>
+                    <a href="https://www.uupm.cc/" target="_blank" rel="noopener noreferrer">uupm.cc 官网</a>
+                    <a href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">MIT License</a>
+                </div>
             </div>
-            <p class="footer-copy">© 2026 UI/UX Pro Max. 基于 MIT 协议开源。</p>
+            <div class="pf-wordmark" aria-hidden="true">UI/UX PRO MAX</div>
+            <div class="pf-bottom">
+                <span>© 2026 UI/UX Pro Max · MIT License</span>
+                <button type="button" id="back-to-top" class="pf-top-btn">回到顶部 <svg class="icon"><use href="#i-arrow-up"/></svg></button>
+            </div>
         </div>
     </footer>
 
-    <button id="back-to-top" aria-label="回到顶部">
-        <i class="fas fa-arrow-up" aria-hidden="true"></i>
-    </button>
+    <!-- Style Lightbox Modal -->
+    <div class="modal-backdrop" id="style-modal" hidden>
+        <div class="style-modal" role="dialog" aria-modal="true" aria-labelledby="sm-title" tabindex="-1">
+            <button type="button" class="modal-close" data-close-modal aria-label="关闭风格档案"><svg class="icon"><use href="#i-x"/></svg></button>
+            <div class="sm-art-wrap" id="sm-art-wrap"></div>
+            <div class="sm-body">
+                <span class="sm-kicker">STYLE DOSSIER</span>
+                <h2 id="sm-title">玻璃拟态</h2>
+                <p class="sm-en" id="sm-en">Glassmorphism</p>
+                <div class="sm-section">
+                    <span class="sm-label">代表色板 · 点击复制</span>
+                    <div class="sm-palette" id="sm-palette"></div>
+                </div>
+                <div class="sm-section">
+                    <span class="sm-label">气质关键词</span>
+                    <div class="sm-tags" id="sm-tags"></div>
+                </div>
+                <div class="sm-section">
+                    <span class="sm-label">适配场景与边界</span>
+                    <p class="sm-desc" id="sm-desc"></p>
+                </div>
+                <div class="sm-query">
+                    <span class="sm-label">检索该风格</span>
+                    <code id="sm-cmd"></code>
+                    <button type="button" class="ps-copy" id="sm-copy-btn" data-copy-target="sm-cmd"><svg class="icon"><use href="#i-copy"/></svg><span>复制</span></button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Command Palette Modal -->
+    <div class="modal-backdrop palette-backdrop" id="palette-modal" hidden>
+        <div class="palette-dialog" role="dialog" aria-modal="true" aria-label="命令速查面板" tabindex="-1">
+            <div class="palette-input-row">
+                <svg class="icon"><use href="#i-search"/></svg>
+                <input type="text" id="palette-input" placeholder="搜索命令、平台、参数或跳转章节…" autocomplete="off" aria-label="搜索命令或章节">
+                <button type="button" class="esc-hint" data-close-palette>ESC</button>
+            </div>
+            <ul class="palette-list" id="palette-list" role="listbox" aria-label="搜索结果"></ul>
+            <div class="palette-footer">
+                <span><kbd>↑</kbd><kbd>↓</kbd> 选择</span>
+                <span><kbd>Enter</kbd> 执行</span>
+                <span>命令类条目按 Enter 直接复制完整命令</span>
+            </div>
+        </div>
+    </div>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
     <script>
         import '../scripts/main.ts';
